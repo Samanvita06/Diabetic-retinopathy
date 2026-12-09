@@ -1,0 +1,6 @@
+{
+  "name": "Lesion-Aware Explainable AI for Diabetic Retinopathy Screening",
+  "description": "AI-assisted diabetic retinopathy screening prototype combining retinal image quality assessment, CLAHE preprocessing, 5-stage DR classification, U-Net lesion segmentation, Grad-CAM explainability, and clinical screening reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
